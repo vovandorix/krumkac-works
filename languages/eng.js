@@ -203,13 +203,17 @@ window.KW_LANGUAGES.en = {
   "app.specula.purpose.feature4": "Working with data from open statistical sources",
 
   "app.specula.interface.title": "Application interface",
-  "app.specula.interface.notice": "The interface is under development. Screenshots will be added as the application takes shape.",
+  "app.specula.interface.notice": "Screenshots of the SPECULA MUNDI interface.",
 
   "app.specula.technical.title": "Technical information",
   "app.specula.technical.platform": "Platform: Windows desktop application",
-  "app.specula.technical.stack": "Technology: Python · PySide6",
+  "app.specula.technical.stack": "Technology: Python · PySide6 · Qt WebEngine",
+  "app.specula.technical.database": "Database: SQLite",
   "app.specula.technical.data": "Data sources: open statistical sources and public APIs",
   "app.specula.technical.updates": "Data updates: manual, on user request",
+  "app.specula.technical.status": "Status: in development",
+
+
 
   "app.specula.download.title": "SPECULA MUNDI",
   "app.specula.download.description": "The application is under active development. A public release is not available yet.",
