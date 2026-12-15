@@ -186,4 +186,35 @@ window.KW_LANGUAGES.bel = {
   "app.garden.download.button": "Спампаваць APK",
   "app.garden.download.placeholder": "Спасылка для спампоўвання хутка з'явіцца."
 
+
+  // SPECULA MUNDI
+  "project.specula.category": "ДАСЛЕДАВАННІ",
+  "project.specula.short": "Настольны даследчы інструмент для маніторынгу і аналізу сусветнай статыстыкі з адкрытых крыніц.",
+  "project.specula.list": "Настольны даследчы інструмент для маніторынгу і аналізу сусветнай статыстыкі з адкрытых крыніц.",
+
+  "title.specula": "SPECULA MUNDI — Krumkač Works",
+  "app.category.specula": "Даследчы інструмент · Windows",
+  "app.desc.specula": "Настольная праграма для збору, сістэматызацыі і аналізу статыстычных даных з адкрытых крыніц.",
+
+  "app.specula.purpose.title": "Назіранне за статыстычнымі працэсамі ў свеце",
+  "app.specula.purpose.text": "SPECULA MUNDI — настольны даследчы інструмент для пошуку, збору і сістэматызацыі статыстычных даных з адкрытых крыніц. Ён аб'ядноўвае паказчыкі з розных галін і дапамагае вывучаць іх змены з цягам часу і параўноўваць даныя розных краін.",
+  "app.specula.purpose.feature1": "Маніторынг паказчыкаў дэмаграфіі, эканомікі, аховы здароўя, сацыяльнай сферы, прамысловасці і экалогіі",
+  "app.specula.purpose.feature2": "Параўнанне статыстычных даных розных краін і перыядаў",
+  "app.specula.purpose.feature3": "Вывучэнне змен з дапамогай графікаў і геаграфічнай візуалізацыі",
+  "app.specula.purpose.feature4": "Праца з данымі адкрытых статыстычных крыніц",
+
+  "app.specula.interface.title": "Інтэрфейс праграмы",
+  "app.specula.interface.notice": "Інтэрфейс знаходзіцца ў распрацоўцы. Здымкі экрана будуць дададзеныя па меры развіцця праграмы.",
+
+  "app.specula.technical.title": "Тэхнічная інфармацыя",
+  "app.specula.technical.platform": "Платформа: настольная праграма для Windows",
+  "app.specula.technical.stack": "Тэхналогіі: Python · PySide6",
+  "app.specula.technical.data": "Крыніцы даных: адкрытыя статыстычныя крыніцы і публічныя API",
+  "app.specula.technical.updates": "Абнаўленне даных: уручную, па запыце карыстальніка",
+
+  "app.specula.download.title": "SPECULA MUNDI",
+  "app.specula.download.description": "Праграма знаходзіцца ў распрацоўцы. Публічная версія пакуль недаступная.",
+  "app.specula.download.button": "Спампаваць SPECULA MUNDI",
+  "app.specula.download.placeholder": "Загрузка будзе даступная пасля першага публічнага выпуску."
+
 };
