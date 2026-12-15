@@ -184,7 +184,7 @@ window.KW_LANGUAGES.ru = {
   "app.garden.download.title": "Скачать MY GARDEN",
   "app.garden.download.description": "Скачайте MY GARDEN для Android.",
   "app.garden.download.button": "Скачать APK",
-  "app.garden.download.placeholder": "Ссылка для скачивания скоро появится."
+  "app.garden.download.placeholder": "Ссылка для скачивания скоро появится.",
 
   // SPECULA MUNDI
   "project.specula.category": "ИССЛЕДОВАНИЯ",
