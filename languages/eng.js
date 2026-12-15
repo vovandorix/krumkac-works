@@ -185,4 +185,35 @@ window.KW_LANGUAGES.en = {
   "app.garden.download.button": "Download APK",
   "app.garden.download.placeholder": "Download link will be available soon."
 
+
+  // SPECULA MUNDI
+  "project.specula.category": "RESEARCH",
+  "project.specula.short": "A desktop research tool for monitoring and analysing global statistics from open sources.",
+  "project.specula.list": "A desktop research tool for monitoring and analysing global statistics from open sources.",
+
+  "title.specula": "SPECULA MUNDI — Krumkač Works",
+  "app.category.specula": "Research tool · Windows",
+  "app.desc.specula": "A desktop application for collecting, organising and analysing statistical data from open sources.",
+
+  "app.specula.purpose.title": "Observe statistical processes across the world",
+  "app.specula.purpose.text": "SPECULA MUNDI is a desktop research tool for finding, collecting and organising statistics from open sources. It brings together indicators from different fields and helps explore how they change over time and compare data between countries.",
+  "app.specula.purpose.feature1": "Monitoring indicators in demography, economy, healthcare, society, industry and ecology",
+  "app.specula.purpose.feature2": "Comparing statistical data between countries and across different periods",
+  "app.specula.purpose.feature3": "Exploring changes with charts and geographical visualisation",
+  "app.specula.purpose.feature4": "Working with data from open statistical sources",
+
+  "app.specula.interface.title": "Application interface",
+  "app.specula.interface.notice": "The interface is under development. Screenshots will be added as the application takes shape.",
+
+  "app.specula.technical.title": "Technical information",
+  "app.specula.technical.platform": "Platform: Windows desktop application",
+  "app.specula.technical.stack": "Technology: Python · PySide6",
+  "app.specula.technical.data": "Data sources: open statistical sources and public APIs",
+  "app.specula.technical.updates": "Data updates: manual, on user request",
+
+  "app.specula.download.title": "SPECULA MUNDI",
+  "app.specula.download.description": "The application is under active development. A public release is not available yet.",
+  "app.specula.download.button": "Download SPECULA MUNDI",
+  "app.specula.download.placeholder": "The download will be available after the first public release."
+
 };
