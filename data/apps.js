@@ -121,4 +121,29 @@ window.KW_APPS = {
     featured: true
   }
 
+
+  specula: {
+    id: "specula-mundi",
+    name: "SPECULA MUNDI",
+    order: 6,
+    status: "development",
+
+    visual: {
+      type: "image",
+      class: "visual-specula",
+      src: "assets/images/works_img/specula_logo.webp"
+    },
+
+    category: "project.specula.category",
+    platform: "WINDOWS",
+
+    descriptions: {
+      home: "project.specula.short",
+      catalog: "project.specula.list"
+    },
+
+    page: "apps/specula-mundi.html",
+    featured: true
+  }
+
 };
