@@ -184,7 +184,7 @@ window.KW_LANGUAGES.bel = {
   "app.garden.download.title": "Спампаваць MY GARDEN",
   "app.garden.download.description": "Спампуйце MY GARDEN для Android.",
   "app.garden.download.button": "Спампаваць APK",
-  "app.garden.download.placeholder": "Спасылка для спампоўвання хутка з'явіцца."
+  "app.garden.download.placeholder": "Спасылка для спампоўвання хутка з'явіцца.",
 
 
   // SPECULA MUNDI
