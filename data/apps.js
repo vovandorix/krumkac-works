@@ -119,9 +119,7 @@ window.KW_APPS = {
 
     page: "apps/quadro.html",
     featured: true
-  }
-
-
+  },
   specula: {
     id: "specula-mundi",
     name: "SPECULA MUNDI",
