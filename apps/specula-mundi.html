@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html data-theme="dark" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width,initial-scale=1" name="viewport" />
+  <title data-i18n="title.specula">SPECULA MUNDI — Krumkač Works</title>
+  <link href="../css/style.css" rel="stylesheet" />
+  <script defer="True" src="../languages/eng.js"></script>
+  <script defer="True" src="../languages/bel.js"></script>
+  <script defer="True" src="../languages/rus.js"></script>
+  <script defer src="../data/apps.js"></script>
+  <script defer="True" src="../js/main.js"></script>
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../favicon-192.png">
+</head>
+
+<body>
+  <header class="site-header"><a class="wordmark" href="../index.html"><span
+        class="wordmark-feather">✦</span><span>Krumkač <b>Works</b></span></a>
+    <nav class="main-nav"><a data-i18n="nav.home" href="../index.html">Home</a><a class="active"
+        data-i18n="nav.projects" href="../programs.html">Projects</a><a data-i18n="nav.about" href="../about.html">About
+        the workshop</a><a data-i18n="nav.contacts" href="../contacts.html">Contact</a></nav>
+    <div aria-label="Select language" class="language-toggle" role="group"><button aria-label="English" data-lang="en"
+        type="button">ENG</button><button aria-label="Беларуская" data-lang="bel" type="button">BEL</button><button
+        aria-label="Русский" data-lang="ru" type="button">RU</button></div><button class="theme-toggle"><span
+        class="theme-icon">☼</span><span class="theme-label" data-i18n="ui.theme.light">Light theme</span></button><button
+      aria-label="Open menu" class="menu-toggle">☰</button>
+  </header>
+
+  <main class="app-page">
+    <a class="back-link" data-i18n="app.back" href="../programs.html">← All projects</a>
+
+    <section class="app-hero" data-app="specula">
+      <div class="app-hero-copy">
+        <p class="eyebrow" data-i18n="app.category.specula">Research tool · Windows</p>
+        <h1 data-app-name>SPECULA MUNDI</h1>
+        <p class="page-lead" data-i18n="app.desc.specula">A desktop application for collecting, organising and analysing statistical data from open sources.</p>
+      </div>
+      <div class="app-hero-art">
+        <img class="app-logo" data-app-logo data-app-logo-prefix="../"
+          src="../assets/images/works_img/specula_logo.webp" alt="SPECULA MUNDI">
+      </div>
+    </section>
+
+    <section class="app-content">
+      <div class="app-tabs" role="tablist">
+        <button class="app-tab active" id="tab-purpose" role="tab" aria-selected="true" aria-controls="panel-purpose"
+          data-tab="purpose" data-i18n="app.common.tab.purpose">Purpose</button>
+        <button class="app-tab" id="tab-interface" role="tab" aria-selected="false" aria-controls="panel-interface"
+          data-tab="interface" data-i18n="app.common.tab.interface">Interface</button>
+        <button class="app-tab" id="tab-technical" role="tab" aria-selected="false" aria-controls="panel-technical"
+          data-tab="technical" data-i18n="app.common.tab.technical">Technical info</button>
+        <button class="app-tab" id="tab-download" role="tab" aria-selected="false" aria-controls="panel-download"
+          data-tab="download" data-i18n="app.common.tab.download">Download</button>
+      </div>
+
+      <div class="app-tab-content">
+        <section class="app-tab-panel active" id="panel-purpose" role="tabpanel" aria-labelledby="tab-purpose">
+          <h2 data-i18n="app.specula.purpose.title">Observe statistical processes across the world</h2>
+          <p data-i18n="app.specula.purpose.text">SPECULA MUNDI is a desktop research tool for finding, collecting and organising statistics from open sources. It brings together indicators from different fields and helps explore how they change over time and compare data between countries.</p>
+          <ul>
+            <li data-i18n="app.specula.purpose.feature1">Monitoring indicators in demography, economy, healthcare, society, industry and ecology</li>
+            <li data-i18n="app.specula.purpose.feature2">Comparing statistical data between countries and across different periods</li>
+            <li data-i18n="app.specula.purpose.feature3">Exploring changes with charts and geographical visualisation</li>
+            <li data-i18n="app.specula.purpose.feature4">Working with data from open statistical sources</li>
+          </ul>
+        </section>
+
+        <section class="app-tab-panel" id="panel-interface" role="tabpanel" aria-labelledby="tab-interface" hidden>
+          <h2 data-i18n="app.specula.interface.title">Application interface</h2>
+          <p data-i18n="app.specula.interface.notice">The interface is under development. Screenshots will be added as the application takes shape.</p>
+        </section>
+
+        <section class="app-tab-panel" id="panel-technical" role="tabpanel" aria-labelledby="tab-technical" hidden>
+          <h2 data-i18n="app.specula.technical.title">Technical information</h2>
+          <ul class="app-technical-list">
+            <li data-i18n="app.specula.technical.platform">Platform: Windows desktop application</li>
+            <li data-i18n="app.specula.technical.stack">Technology: Python · PySide6</li>
+            <li data-i18n="app.specula.technical.data">Data sources: open statistical sources and public APIs</li>
+            <li data-i18n="app.specula.technical.updates">Data updates: manual, on user request</li>
+          </ul>
+        </section>
+
+        <section class="app-tab-panel" id="panel-download" role="tabpanel" aria-labelledby="tab-download" hidden>
+          <h2 data-i18n="app.specula.download.title">SPECULA MUNDI</h2>
+          <p data-i18n="app.specula.download.description">The application is under active development. A public release is not available yet.</p>
+          <div class="app-download-action">
+            <button class="btn btn-primary" type="button" disabled data-i18n="app.specula.download.button">Download SPECULA MUNDI</button>
+            <p class="app-download-placeholder" data-i18n="app.specula.download.placeholder">The download will be available after the first public release.</p>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner"><a class="wordmark footer-wordmark" href="../index.html"><span
+        class="wordmark-feather">✦</span><span>Krumkač <b>Works</b></span></a>
+      <p data-i18n="footer.tagline">An independent workshop for software, games and ideas.</p><span class="footer-copyright">© 2026 Krumkač Works</span>
+    </div>
+  </footer>
+</body>
+</html>
