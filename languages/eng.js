@@ -183,7 +183,7 @@ window.KW_LANGUAGES.en = {
   "app.garden.download.title": "Download MY GARDEN",
   "app.garden.download.description": "Download MY GARDEN for Android.",
   "app.garden.download.button": "Download APK",
-  "app.garden.download.placeholder": "Download link will be available soon."
+  "app.garden.download.placeholder": "Download link will be available soon.",
 
 
   // SPECULA MUNDI
