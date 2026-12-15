@@ -203,13 +203,17 @@ window.KW_LANGUAGES.ru = {
   "app.specula.purpose.feature4": "Работа с данными открытых статистических источников",
 
   "app.specula.interface.title": "Интерфейс программы",
-  "app.specula.interface.notice": "Интерфейс находится в разработке. Скриншоты будут добавлены по мере развития программы.",
+  "app.specula.interface.notice": "Скриншоты интерфейса SPECULA MUNDI.",
 
   "app.specula.technical.title": "Техническая информация",
   "app.specula.technical.platform": "Платформа: настольное приложение для Windows",
-  "app.specula.technical.stack": "Технологии: Python · PySide6",
+  "app.specula.technical.stack": "Технологии: Python · PySide6 · Qt WebEngine",
+  "app.specula.technical.database": "База данных: SQLite",
   "app.specula.technical.data": "Источники данных: открытые статистические источники и публичные API",
   "app.specula.technical.updates": "Обновление данных: вручную, по запросу пользователя",
+  "app.specula.technical.status": "Статус: в разработке",
+
+
 
   "app.specula.download.title": "SPECULA MUNDI",
   "app.specula.download.description": "Программа находится в разработке. Публичная версия пока недоступна.",
