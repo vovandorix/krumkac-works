@@ -185,4 +185,35 @@ window.KW_LANGUAGES.ru = {
   "app.garden.download.description": "Скачайте MY GARDEN для Android.",
   "app.garden.download.button": "Скачать APK",
   "app.garden.download.placeholder": "Ссылка для скачивания скоро появится."
+
+  // SPECULA MUNDI
+  "project.specula.category": "ИССЛЕДОВАНИЯ",
+  "project.specula.short": "Настольный исследовательский инструмент для мониторинга и анализа мировой статистики из открытых источников.",
+  "project.specula.list": "Настольный исследовательский инструмент для мониторинга и анализа мировой статистики из открытых источников.",
+
+  "title.specula": "SPECULA MUNDI — Krumkač Works",
+  "app.category.specula": "Исследовательский инструмент · Windows",
+  "app.desc.specula": "Настольная программа для сбора, систематизации и анализа статистических данных из открытых источников.",
+
+  "app.specula.purpose.title": "Наблюдение за статистическими процессами в мире",
+  "app.specula.purpose.text": "SPECULA MUNDI — настольный исследовательский инструмент для поиска, сбора и систематизации статистических данных из открытых источников. Он объединяет показатели из разных областей и помогает изучать их изменения во времени и сравнивать данные разных стран.",
+  "app.specula.purpose.feature1": "Мониторинг показателей демографии, экономики, здравоохранения, социальной сферы, промышленности и экологии",
+  "app.specula.purpose.feature2": "Сравнение статистических данных разных стран и периодов",
+  "app.specula.purpose.feature3": "Изучение изменений с помощью графиков и географической визуализации",
+  "app.specula.purpose.feature4": "Работа с данными открытых статистических источников",
+
+  "app.specula.interface.title": "Интерфейс программы",
+  "app.specula.interface.notice": "Интерфейс находится в разработке. Скриншоты будут добавлены по мере развития программы.",
+
+  "app.specula.technical.title": "Техническая информация",
+  "app.specula.technical.platform": "Платформа: настольное приложение для Windows",
+  "app.specula.technical.stack": "Технологии: Python · PySide6",
+  "app.specula.technical.data": "Источники данных: открытые статистические источники и публичные API",
+  "app.specula.technical.updates": "Обновление данных: вручную, по запросу пользователя",
+
+  "app.specula.download.title": "SPECULA MUNDI",
+  "app.specula.download.description": "Программа находится в разработке. Публичная версия пока недоступна.",
+  "app.specula.download.button": "Скачать SPECULA MUNDI",
+  "app.specula.download.placeholder": "Загрузка будет доступна после первого публичного релиза."
+
 };
